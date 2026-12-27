@@ -4,10 +4,6 @@ My areas of interest include programming, software developent, 3D modelling and 
 
 I started learning Python in 2022 and since then, I have also picked up some basic Java, TypeScript and Rust.
 
-I am currently working as a freelance software developer.
-
-I also have a Youtube channel where I post videos about my projects.
-
 Links:
 
 [Youtube](https://www.youtube.com/@ottokokstein/videos)
