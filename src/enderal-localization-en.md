@@ -41,13 +41,13 @@ More info about the process of localization itself can be found [here](https://e
 
 ## Download
 
+Enderal SE on Steam and on Mod:Pub ([https://mod.pub/enderal-se/38-enderal-se](https://mod.pub/enderal-se/38-enderal-se)) already contains this localization. Original Enderal on Steam doesn't contain this localization because its developers no longer maintain it.
+
 The localization can be downloaded on Nexus Mods, where I uploaded it with the developers’ permission. Nexus Mods is also ideal for reporting bugs and issues, so feel free to leave a message there if you encounter any problems.
 
-Localization of the original Enderal (Classic Edition): [https://www.nexusmods.com/enderal/mods/327](https://www.nexusmods.com/enderal/mods/327)
+Localization of the original Enderal: [https://www.nexusmods.com/enderal/mods/327](https://www.nexusmods.com/enderal/mods/327)
 
 Localization of Enderal SE (Special Edition): [https://www.nexusmods.com/enderalspecialedition/mods/996](https://www.nexusmods.com/enderalspecialedition/mods/996)
-
-Enderal SE on Mod:Pub ([https://mod.pub/enderal-se/38-enderal-se](https://mod.pub/enderal-se/38-enderal-se)) already contains this localization, so there is no need to download it from Nexus Mods.
 
 ## Showcase
 
